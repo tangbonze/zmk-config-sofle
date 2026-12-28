@@ -7,10 +7,13 @@
  * Sofle split keyboard keymap - ZMK-Vial branch
  */
 
+#define ZMK_BEHAVIORS_KEEP_MKP
+
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
+#include <dt-bindings/zmk/pointing.h>
 
 #define DEFAULT 0
 #define LOWER   1
@@ -95,6 +98,6 @@
     /* Keep every behavior Vial can assign (no &rgb_ug or &bl since lighting is disabled) */
     ft_vial_refs {
         refs = <&kp &mt &lt &mo &to &tog &sl &sk &trans &none &bt &out &bootloader &sys_reset
-                &caps_word &key_repeat &gresc &ftv_mac &ftv_td>;
+                &caps_word &key_repeat &gresc &mkp &mmv &msc &ftv_mac &ftv_td>;
     };
 };
