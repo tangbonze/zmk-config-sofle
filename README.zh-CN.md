@@ -50,7 +50,7 @@
 ## 使用 ZMK Studio
 
 1. 分别刷入左右手固件（左手 = 主机，右手 = 从机），并用 USB 连接**左手**。
-2. 在桌面端 Chrome 或 Edge 打开 [ZMK Studio](https://zmk.studio/)，选择 **`Sofle Studio`**。
+2. 在桌面端 Chrome 或 Edge 打开 [ZMK Studio](https://zmk.studio/)，选择 **`Sofle by Keebnerd`**。
 3. 主机端已设置 `CONFIG_ZMK_STUDIO_LOCKING=n`，固件**默认处于解锁状态**，连接后即可直接改键。
 
 ## 键位布局

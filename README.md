@@ -50,7 +50,7 @@ Download from **GitHub Actions → latest run → Artifacts → `zmk-firmware`**
 ## Using ZMK Studio
 
 1. Flash both halves (left = central, right = peripheral) and connect the **left half** over USB.
-2. Open [ZMK Studio](https://zmk.studio/) in desktop Chrome or Edge (Web Serial) and select **`Sofle Studio`**.
+2. Open [ZMK Studio](https://zmk.studio/) in desktop Chrome or Edge (Web Serial) and select **`Sofle by Keebnerd`**.
 3. `CONFIG_ZMK_STUDIO_LOCKING=n` is enabled on the central half, so Studio is **unlocked by default** and ready for live editing without pressing an unlock key.
 
 ## Keymap Layout
