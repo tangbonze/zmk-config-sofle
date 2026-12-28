@@ -12,5 +12,8 @@ manifest:
     - name: zmk-vial
       remote: zmk-vial
       revision: main
+    - name: zmk-control-hid
+      remote: zmk-vial
+      revision: main
   self:
     path: config
