@@ -1,5 +1,11 @@
-# 默认入口：依赖下载到 <仓库>/dependencies
-#   cd <repo> && west init -l config
 manifest:
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+  projects:
+    - name: zmk
+      remote: zmkfirmware
+      revision: v0.3.0
+      import: app/west.yml
   self:
-    import: west-isolated.yml
+    path: config
