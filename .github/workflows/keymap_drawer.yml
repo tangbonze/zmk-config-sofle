@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - main
+      - DYA
     paths:
       - ".github/workflows/keymap_drawer.yml"
       - "keymap_drawer.config.yaml"
@@ -35,7 +35,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: DYA
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"

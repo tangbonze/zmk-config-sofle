@@ -3,7 +3,7 @@ name: Build ZMK firmware (DYA Studio)
 on:
   push:
     branches:
-      - main
+      - DYA
   pull_request:
   workflow_dispatch:
     inputs:
