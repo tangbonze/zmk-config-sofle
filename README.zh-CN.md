@@ -50,7 +50,7 @@
 ## 使用 DYA Studio
 
 1. 分别刷入左右手固件（左手 = 主机，右手 = 从机），用 Chrome / Edge（或 Android Chrome / iOS Bluefy）打开 <https://studio.dya.cormoran.works/>。
-2. 通过 **USB（Web Serial）** 或 **蓝牙（Web Bluetooth）** 连接**左手**（`Sofle DYA`）。
+2. 通过 **USB（Web Serial）** 或 **蓝牙（Web Bluetooth）** 连接**左手**（`Sofle by Keebnerd`）。
 3. 主机端已设置 `CONFIG_ZMK_STUDIO_LOCKING=n`，**默认常开解锁**。
 
 ### DYA 扩展功能
