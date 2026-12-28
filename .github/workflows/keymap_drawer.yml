@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - zmk-studio
+      - zmk-vial
     paths:
       - ".github/workflows/keymap_drawer.yml"
       - "keymap_drawer.config.yaml"
@@ -35,7 +35,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: zmk-studio
+          ref: zmk-vial
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"

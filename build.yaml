@@ -1,29 +1,27 @@
-# Sofle build matrix (Official ZMK v0.3.0 + unlocked ZMK Studio, OLED & nice!view)
+# Sofle build matrix (ZMK main + tangbonze/zmk-vial, OLED & nice!view)
 ---
 include:
   # ================= OLED (SSD1306 128x32) =================
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: sofle_left
-    snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_WIDGET_BATTERY_STATUS_SHOW_PERCENTAGE=y
+    snippet: sofle-oled
     artifact-name: sofle_left_oled
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: sofle_right
-    cmake-args: -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_WIDGET_BATTERY_STATUS_SHOW_PERCENTAGE=y
+    snippet: sofle-oled
     artifact-name: sofle_right_oled
 
   # ================= nice!view =================
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: sofle_left nice_view_adapter nice_view
-    snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_SSD1306=n
+    snippet: sofle-no-display
     artifact-name: sofle_left_niceview
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: sofle_right nice_view_adapter nice_view
-    cmake-args: -DCONFIG_SSD1306=n
+    snippet: sofle-no-display
     artifact-name: sofle_right_niceview
 
   # ================= Settings Reset =================
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: settings_reset
     artifact-name: settings_reset
