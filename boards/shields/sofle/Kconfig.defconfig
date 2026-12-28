@@ -26,7 +26,7 @@ if SHIELD_SOFLE_LEFT
 # ZMK_SPLIT_ROLE_CENTRAL default y）。Sofle 默认就是左手主控，不是右手。
 config ZMK_KEYBOARD_NAME
     # 蓝牙设备名限制 16 字节
-    default "Sofle DYA"
+    default "Sofle by Keebnerd"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
