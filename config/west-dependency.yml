@@ -68,6 +68,8 @@ manifest:
     - name: zmk-feature-runtime-macro
     # 运行时组合键
     - name: zmk-feature-runtime-combo
+    # 运行时连击（Tap Dance）
+    - name: zmk-feature-runtime-tapdance
     # 输入流：实时回传按键事件（DYA Studio 按键高亮）
     - name: zmk-feature-input-stream
     # 物理布局：DYA Studio 用它在网页上正确绘制键盘

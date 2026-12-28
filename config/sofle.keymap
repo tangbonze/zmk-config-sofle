@@ -43,6 +43,7 @@
 #define ZMK_BEHAVIORS_KEEP_MKP
 
 #include <behaviors.dtsi>
+#include <behaviors/runtime_tapdance.dtsi>
 // 引入 rsr_trans（无动作的运行时编码器行为）。真正的实例在下方
 // / { behaviors { ... } } 里按左右编码器分别定义，带默认回落绑定。
 #include <behaviors/runtime-sensor-rotate.dtsi>
