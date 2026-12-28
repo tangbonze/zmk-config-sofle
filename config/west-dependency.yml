@@ -101,6 +101,9 @@ manifest:
     - name: zmk-matrix-tester
       remote: tangbonze
       revision: main
+    - name: zmk-control-hid
+      remote: tangbonze
+      revision: main
 
   self:
     path: config
