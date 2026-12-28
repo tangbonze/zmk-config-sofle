@@ -50,8 +50,8 @@ Download from **GitHub Actions → latest run → Artifacts → `zmk-firmware`**
 ## Using Vial (ZMK-Vial)
 
 1. Flash both halves (left = central, right = peripheral).
-2. Connect the **left half** (`Sofle Vial`) over **USB** and open [Vial](https://vial.rocks/) or the Vial desktop app. For wireless editing, pair over Bluetooth and click **Connect Bluetooth** in a BLE-capable Vial desktop build (`CONFIG_FT_VIAL_BLE=y`).
-- **Keyboard name:** `Sofle Vial` (definition: `config/ft_vial/sofle_choc/ft_vial_keyboard.h`, migrated from `zmk-config-soflechocwireless`)
+2. Connect the **left half** (`Sofle by Keebnerd`) over **USB** and open [Vial](https://vial.rocks/) or the Vial desktop app. For wireless editing, pair over Bluetooth and click **Connect Bluetooth** in a BLE-capable Vial desktop build (`CONFIG_FT_VIAL_BLE=y`).
+- **Keyboard name:** `Sofle by Keebnerd` (BLE: `Sofle`, USB manufacturer: `Keebnerd`; definition: `config/ft_vial/sofle_choc/ft_vial_keyboard.h`)
 - **Encoders:** Both EC11 rotary encoders are supported in Vial's **Encoders** tab
 - **Unlock combo:** Hold the two top-left keys on the left half (default `` ` `` and `1`) when Vial asks to unlock
 

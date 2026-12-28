@@ -50,8 +50,8 @@
 ## 使用 Vial（ZMK-Vial）
 
 1. 分别刷入左右手固件（左手 = 主机，右手 = 从机）。
-2. 用 **USB** 连接**左手**（`Sofle Vial`），打开 [Vial](https://vial.rocks/) 或 Vial 桌面客户端。 若需无线改键，配对蓝牙后可在支持 BLE 的 Vial 桌面版点击 **Connect Bluetooth**（已开启 `CONFIG_FT_VIAL_BLE=y`）。
-- **键盘名称：** `Sofle Vial`（定义文件：`config/ft_vial/sofle_choc/ft_vial_keyboard.h`，迁自 `zmk-config-soflechocwireless`）
+2. 用 **USB** 连接**左手**（`Sofle by Keebnerd`），打开 [Vial](https://vial.rocks/) 或 Vial 桌面客户端。 若需无线改键，配对蓝牙后可在支持 BLE 的 Vial 桌面版点击 **Connect Bluetooth**（已开启 `CONFIG_FT_VIAL_BLE=y`）。
+- **键盘名称：** `Sofle by Keebnerd`（蓝牙名：`Sofle`，USB 厂商名：`Keebnerd`；定义文件：`config/ft_vial/sofle_choc/ft_vial_keyboard.h`）
 - **编码器：** 支持在 Vial 的 **Encoders** 页面按层配置左右双 EC11 编码器
 - **解锁组合键：** Vial 提示解锁时，按住左手左上角两颗键（默认 `` ` `` 和 `1`）
 
