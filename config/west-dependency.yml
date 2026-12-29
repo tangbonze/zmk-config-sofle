@@ -89,12 +89,6 @@ manifest:
     - name: zmk-feature-fast-keymap
     # 设备信息：固件版本、uptime、分半信息
     - name: zmk-feature-device-info
-    # 抖键诊断：逐键抖动检测
-    - name: zmk-feature-kscan-diagnostics
-    # 看门狗：死机记录
-    - name: zmk-feature-watchdog
-    # 电池历史曲线
-    - name: zmk-module-battery-history
 
     # ---------------------------------------------------------------------
     # ZMK KeyTester 物理矩阵直读模块（WebHID Raw HID）
