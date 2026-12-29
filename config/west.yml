@@ -15,6 +15,9 @@ manifest:
     - name: zmk-control-hid
       remote: zmk-vial
       revision: main
+    - name: zmk-ble-priority
+      url: https://github.com/tangbonze/zmk-ble-priority
+      revision: main
   self:
     path: config
 # zmk-control-hid-sync: c351e14
