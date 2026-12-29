@@ -106,6 +106,9 @@ manifest:
     - name: zmk-control-hid
       remote: tangbonze
       revision: main
+    - name: zmk-ble-priority
+      url: https://github.com/tangbonze/zmk-ble-priority
+      revision: main
 
   self:
     path: config
